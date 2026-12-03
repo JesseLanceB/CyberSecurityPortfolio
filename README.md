@@ -12,16 +12,13 @@ This portfolio collects my hands-on security work: detection engineering, incide
 
 | Project | What I did | Tools & Skills |
 |---|---|---|
+| [**Microsoft Sentinel Detection Lab**](https://github.com/JesseLanceB/sentinel-detection-lab) | Built three near-real-time KQL detections in Microsoft Sentinel, for renamed system binaries (T1036.003), Defender exclusions (T1562.001) and deleted diagnostic settings (T1562.008), each tested against a harmless attack simulation. Traced a duplicate-alert bug by rebuilding each rule run's query window from the `SecurityAlert` table, then moved the rules to NRT, cutting detection time from about 13 minutes to about 3 with one alert per event. Tested what happens when an attacker cuts the log pipeline a detection depends on. | Microsoft Sentinel, KQL, Azure Monitor Agent, Sysmon, Microsoft Defender, Azure Activity log |
 | [**AI Chatbot Security Assessment**](https://github.com/JesseLanceB/llm-chatbot-security) (capstone, team of 5) | Threat-modelled a self-hosted LLM chatbot with STRIDE across five components and mapped requirements to PIPEDA, ISO/IEC 27001 and NIST CSF. Confirmed indirect prompt injection, system prompt leakage and an unauthenticated model API; tested XSS via model output (LLM05), ruling out reflected and stored XSS. Published my own [Docker image](https://hub.docker.com/r/jlib3027/chatbot-ollama). | Open WebUI, Ollama, Phi-3, Docker, Kali, STRIDE, OWASP LLM Top 10 |
 | **Detection Engineering Labs** | Built a [detection for masquerading](https://github.com/JesseLanceB/sysmon-masquerading-detection) (MITRE ATT&CK T1036.003) using the Sysmon `OriginalFileName` field, tested with Atomic Red Team; wrote YARA rules from threat intel on the ClickFix generator campaign; mapped CAR analytics for port scanning and UAC bypass. | Sysmon, Atomic Red Team, YARA, MITRE ATT&CK, CAR |
 | **Wazuh EDR Home Lab** | Deployed a Wazuh manager, indexer and dashboard, fixed systemd start-up timeouts and a port-binding failure, and enrolled a Windows 11 endpoint agent. | Wazuh, Linux, systemd, Windows 11, VMware |
 | **Network & Memory Forensics** | Investigated CyberDefenders incidents from packet captures and memory images: HawkEye keylogger (24/24), Tomcat Takeover (8/8), PsExec lateral movement and ActiveMQ CVE-2023-46604, each documented with a timeline, IOC table and recommendations. | Wireshark, NetworkMiner, Volatility |
 | **AWS Cloud Security Lab** | Built a segmented VPC with security groups, NACLs, WAF, GuardDuty and Suricata IDS, shipping logs with Filebeat into Elasticsearch/Kibana. | AWS, Suricata, ELK, Filebeat |
 | **Threat Intelligence Visualization** | Turned AlienVault OTX exports (STIX, CSV) into pandas dataframes and plotly charts, and compared indicator collections in code. | Python, pandas, plotly, STIX |
-
-## 🚧 In Progress
-
-- **[Microsoft Sentinel Detection Lab](https://github.com/JesseLanceB/sentinel-detection-lab):** Sysmon telemetry from an Azure VM into Sentinel; first KQL analytics rule (T1036.003) live and tested. *Target: December 2026*
 
 ## 🗂️ Earlier Work
 
@@ -38,13 +35,13 @@ This portfolio collects my hands-on security work: detection engineering, incide
 
 ## 🧠 Skills & Tools
 
-- **SIEM, EDR & Monitoring:** Splunk, Wazuh, Elasticsearch/Kibana, Grafana, CheckMK, Suricata
+- **SIEM, EDR & Monitoring:** Microsoft Sentinel, Splunk, Wazuh, Elasticsearch/Kibana, Grafana, CheckMK, Suricata
 - **Detection & Threat Intel:** Sysmon, YARA, MITRE ATT&CK, CAR, AlienVault OTX, STIX/OpenIOC
 - **Offensive & Assessment:** Kali Linux, Nmap, Metasploit, OpenVAS, STRIDE threat modelling, OWASP LLM Top 10
 - **Forensics:** Wireshark, NetworkMiner, Volatility, FTK Imager, SIFT Workstation
-- **Cloud & Identity:** Microsoft Azure (Entra ID, Azure SQL Managed Instance), AWS (EC2, VPC, WAF, GuardDuty)
+- **Cloud & Identity:** Microsoft Azure (Monitor, Log Analytics, diagnostic settings, Entra ID, Azure SQL Managed Instance), AWS (EC2, VPC, WAF, GuardDuty)
 - **ITSM:** BMC Remedy, Jira Service Management, ServiceNow
-- **Scripting & Data:** Python (pandas, plotly), SQL, PowerShell
+- **Scripting & Data:** KQL, Python (pandas, plotly), SQL, PowerShell
 - **Platforms:** Windows, Linux, macOS, Docker, VMware
 
 ## 🏆 Certifications
